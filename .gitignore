@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 实验数据（数据量大且属于原始资料，不入库）
+*.xlsx
+*.xls
+*.csv
+*.zip
+*.mp4
+*.avi
+*.png
+*.jpg
+*.jpeg
+
+# 临时文件
+tmp/
+temp/

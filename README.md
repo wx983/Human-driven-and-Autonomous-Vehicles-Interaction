@@ -62,7 +62,7 @@ The experiments are conducted in the CARLA simulator with a VR headset equipped 
 
 ## 因果推断 / Causal Inference
 
-由于实验样本量有限，采用简单因果推断框架评估“交叉口来车为 AV（T=1）还是 HV（T=0）”对驾驶员行为的影响：
+采用CausalForestDML因果推断框架评估“交叉口来车为 AV（T=1）还是 HV（T=0）”对驾驶员行为的影响：
 
 - **OLSandPSM.ipynb**：OLS 回归 + 倾向得分匹配/分层（causalinference 包）；
 - **DML_X成熟版.ipynb**：双机器学习（DML）估计条件平均处理效应（CATE），并用 SHAP 分析各特征重要性；
@@ -94,7 +94,6 @@ pip install pandas numpy matplotlib seaborn openpyxl opencv-python econml causal
 python 一键导出数据.py
 
 # 3. 打开分析 Notebook
-jupyter notebook OLSandPSM.ipynb
 jupyter notebook DML_X成熟版.ipynb
 
 # 4. 运行出图脚本生成图表
@@ -102,9 +101,6 @@ python 分布密度图_TTC.py
 python 整体曲线图_egoSpeed.py
 ```
 
-## 参考 / Reference
-
-- 因果推断建模过程参考：<https://blog.csdn.net/weixin_38008864/article/details/104191299>
 
 ## License
 
